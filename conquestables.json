@@ -39,7 +39,7 @@
       "y": 1175,
       "x": 1255
     },
-    "owner": "Cyrene"
+    "owner": "Eleusis"
   },
   "the sunderlands": {
     "coords": {
@@ -207,7 +207,7 @@
       "y": 150,
       "x": 1780
     },
-    "owner": "Eleusis"
+    "owner": "Hashan"
   },
   "the northern plains": {
     "coords": {
@@ -221,7 +221,7 @@
       "y": 650,
       "x": 1030
     },
-    "owner": "Cyrene"
+    "owner": "Targossas"
   },
   "the cyrene road": {
     "coords": {
@@ -242,7 +242,7 @@
       "y": 838,
       "x": 1058
     },
-    "owner": "Eleusis"
+    "owner": "Mhaldor"
   },
   "a dwarven camp": {
     "coords": {
@@ -277,7 +277,7 @@
       "y": 745,
       "x": 1075
     },
-    "owner": "Cyrene"
+    "owner": "Mhaldor"
   },
   "the dardanic grasslands": {
     "coords": {
@@ -382,7 +382,7 @@
       "y": 457,
       "x": 1562
     },
-    "owner": "Eleusis"
+    "owner": "Hashan"
   },
   "the northern vashnar mountains": {
     "coords": {
@@ -529,7 +529,7 @@
       "y": 360,
       "x": 785
     },
-    "owner": "Ashtan"
+    "owner": "Eleusis"
   },
   "the village of tasur'ke": {
     "coords": {
@@ -550,7 +550,7 @@
       "y": 445,
       "x": 860
     },
-    "owner": "Cyrene"
+    "owner": "Eleusis"
   },
   "the aerinewild": {
     "coords": {
@@ -599,6 +599,20 @@
       "y": 745,
       "x": 745
     },
-    "owner": "Cyrene"
+    "owner": "Mhaldor"
+  },
+  "forest watch": {
+    "coords": {
+      "y": 335,
+      "x": 1690
+    },
+    "owner": "Eleusis"
+  },
+  "the excised ruins of the dawnspear": {
+    "coords": {
+      "y": 800,
+      "x": 1880
+    },
+    "owner": "Targossas"
   }
 }
