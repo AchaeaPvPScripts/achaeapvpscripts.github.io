@@ -154,7 +154,7 @@
     }
   },
   "the vashnar mountains": {
-    "owner": "Eleusis",
+    "owner": "Mhaldor",
     "coords": {
       "y": 745,
       "x": 745
@@ -196,7 +196,7 @@
     }
   },
   "the northern wilderness": {
-    "owner": "Eleusis",
+    "owner": "Hashan",
     "coords": {
       "y": 150,
       "x": 1780
@@ -392,7 +392,7 @@
     }
   },
   "the zaphar river": {
-    "owner": "Eleusis",
+    "owner": "Hashan",
     "coords": {
       "y": 457,
       "x": 1562
@@ -595,10 +595,24 @@
     }
   },
   "the dakhota hills": {
-    "owner": "Eleusis",
+    "owner": "Mhaldor",
     "coords": {
       "y": 838,
       "x": 1058
     }
+  },
+  "forest watch": {
+    "coords": {
+      "y": 380,
+      "x": 1690
+    },
+    "owner": "Eleusis"
+  },
+  "the excised ruins of the dawnspear": {
+    "coords": {
+      "y": 820,
+      "x": 1830
+    },
+    "owner": "Targossas"
   }
 }
